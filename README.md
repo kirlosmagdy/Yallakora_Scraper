@@ -32,19 +32,13 @@ A **Python web scraping project** that automatically extracts daily football mat
    cd Yallakora_Scraper
    ```
 
-2. **Install dependencies:**
-
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-3. **Run the scraper:**
+2. **Run the scraper:**
 
    ```bash
    python yallakora_scraper.py
    ```
 
-4. **Output:**
+3. **Output:**
 
    * A CSV file containing all matches of the day will be generated in the project directory.
 
@@ -65,23 +59,4 @@ A **Python web scraping project** that automatically extracts daily football mat
 * 🔎 Include player statistics and lineups.
 * 🔤 Automate daily scraping using a scheduler or cron job.
 
----
 
-## 👤 Author
-
-**Kirlos Magdy**
-Junior Data Engineer | Python Developer | Web Scraping Enthusiast
-✨ [GitHub](https://github.com/kirlosmagdy) | [LinkedIn](https://www.linkedin.com/in/kirlosmagdy)
-
----
-
-## 💪 Contributing
-
-Contributions, issues, and feature requests are welcome!
-Feel free to open a pull request or create an issue to improve this project.
-
----
-
-## 🛠️ License
-
-This project is licensed under the **MIT License** — feel free to use and modify it as you wish.
